@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en" class="smooth-scroll">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover WanderLux's mission to transform travel through sustainable, curated experiences. Meet our expert team and learn about our commitment to conscious exploration.">
+    <title>About WanderLux - Our Story, Mission & Values</title>
+    <link rel="stylesheet" href="../css/main.css">
+  
+  <script type="module" async src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fwanderlux3791back.builtwithrocket.new&_be=https%3A%2F%2Fappanalytics.rocket.new&_v=0.1.14"></script>
+  <script type="module" defer src="https://static.rocket.new/rocket-shot.js?v=0.0.2"></script>
+  </head>
+<body class="bg-background">
+    <!-- Navigation -->
+    <nav id="main-nav" class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm shadow-subtle transition-all duration-300">
+        <div class="container-custom">
+            <div class="flex items-center justify-between py-4">
+                <!-- Logo -->
+                <a href="homepage.html" class="flex items-center space-x-2">
+                    <svg class="w-10 h-10" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="20" r="18" fill="#2E86AB" opacity="0.1"/>
+                        <path d="M20 8C13.373 8 8 13.373 8 20C8 26.627 13.373 32 20 32C26.627 32 32 26.627 32 20C32 13.373 26.627 8 20 8ZM20 10C25.514 10 30 14.486 30 20C30 25.514 25.514 30 20 30C14.486 30 10 25.514 10 20C10 14.486 14.486 10 20 10Z" fill="#2E86AB"/>
+                        <path d="M20 12C15.589 12 12 15.589 12 20C12 24.411 15.589 28 20 28C24.411 28 28 24.411 28 20C28 15.589 24.411 12 20 12ZM20 14C23.309 14 26 16.691 26 20C26 23.309 23.309 26 20 26C16.691 26 14 23.309 14 20C14 16.691 16.691 14 20 14Z" fill="#A23B72"/>
+                        <circle cx="20" cy="20" r="3" fill="#F18F01"/>
+                    </svg>
+                    <span class="font-headline text-2xl font-semibold text-primary">WanderLux</span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="destinations_hub.html" class="nav-link">Destinations</a>
+                    <a href="trip_details.html" class="nav-link">Experiences</a>
+                    <a href="traveler_stories.html" class="nav-link">Stories</a>
+                    <a href="about_wander_lux.html" class="nav-link text-primary font-medium">About</a>
+                    <a href="contact_support.html" class="nav-link">Contact</a>
+                    <button class="btn btn-primary">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1f4236f83-1767027641753.png" alt="Explore icon" class="w-5 h-5 mr-2">
+                        Start Exploring
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg hover:bg-primary-50 transition-colors">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1b5957374-1766482728093.png" alt="Menu icon" class="w-6 h-6">
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-neutral-200">
+            <div class="container-custom py-4 space-y-4">
+                <a href="destinations_hub.html" class="block nav-link py-2">Destinations</a>
+                <a href="trip_details.html" class="block nav-link py-2">Experiences</a>
+                <a href="traveler_stories.html" class="block nav-link py-2">Stories</a>
+                <a href="about_wander_lux.html" class="block nav-link py-2 text-primary font-medium">About</a>
+                <a href="contact_support.html" class="block nav-link py-2">Contact</a>
+                <button class="btn btn-primary w-full">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1f4236f83-1767027641753.png" alt="Explore icon" class="w-5 h-5 mr-2">
+                    Start Exploring
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative h-[70vh] flex items-center justify-center overflow-hidden mt-16">
+        <div class="absolute inset-0 w-full h-full">
+            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_16beca7f1-1768132561336.png" 
+                 alt="Diverse group of travelers exploring scenic mountain landscape together, representing WanderLux's community-focused approach" 
+                 class="w-full h-full object-cover"
+                 onerror="this.src='https://images.pexels.com/photos/1659438/pexels-photo-1659438.jpeg?auto=compress&cs=tinysrgb&w=1920'; this.onerror=null;">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="relative z-10 container-custom text-center text-white animate-fade-in">
+            <span class="badge bg-white/20 text-white text-sm uppercase tracking-wider mb-4 inline-block backdrop-blur-sm">Our Story</span>
+            <h1 class="text-5xl md:text-7xl font-headline font-semibold mb-6 text-balance ">
+                Where Wanderlux<br>
+                <span class="text-accent-300">Meets Purpose</span>
+            </h1>
+            <p class="text-xl md:text-2xl font-body mb-8 max-w-3xl mx-auto text-balance opacity-90 text-white">
+                We believe travel is not just about destinations—it's about transformation, connection, and conscious exploration.
+            </p>
+        </div>
+    </section>
+
+    <!-- Mission Statement -->
+    <section id="mission" class="section-padding bg-white">
+        <div class="container-custom">
+            <div class="max-w-4xl mx-auto text-center">
+                <span class="badge badge-primary text-sm uppercase tracking-wider mb-4 inline-block">Our Mission</span>
+                <h2 class="text-4xl md:text-5xl font-headline font-semibold mb-8">Transform Your Perspective, Not Just Your Location</h2>
+                <p class="text-xl text-text-secondary mb-12 leading-relaxed">
+                    At WanderLux, we curate life-changing experiences that align with your values and aspirations. We speak to sophisticated travelers who value authentic experiences over tourist traps, sustainability over convenience, and memories over material possessions. It's the intersection of wanderlust and luxury, where adventure meets refinement.
+                </p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+                    <!-- Value 1 -->
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-primary-50 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1b663868b-1768048677878.png" alt="Authentic experiences icon" class="w-10 h-10">
+                        </div>
+                        <h3 class="text-xl font-headline font-semibold mb-3">Authentic Experiences</h3>
+                        <p class="text-text-secondary">We prioritize genuine cultural connections over manufactured tourist attractions</p>
+                    </div>
+
+                    <!-- Value 2 -->
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-success-50 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_124fad923-1765293575722.png" alt="Sustainable travel icon" class="w-10 h-10">
+                        </div>
+                        <h3 class="text-xl font-headline font-semibold mb-3">Sustainable Travel</h3>
+                        <p class="text-text-secondary">Every journey respects local communities and preserves natural environments</p>
+                    </div>
+
+                    <!-- Value 3 -->
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-accent-50 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_173f8960c-1769071016658.png" alt="Transformative journeys icon" class="w-10 h-10">
+                        </div>
+                        <h3 class="text-xl font-headline font-semibold mb-3">Transformative Journeys</h3>
+                        <p class="text-text-secondary">We create experiences that change perspectives and enrich lives</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder Story -->
+    <section id="founder-story" class="section-padding bg-gradient-to-br from-primary-50 to-secondary-50">
+        <div class="container-custom">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Image -->
+                <div class="relative">
+                    <div class="aspect-portrait rounded-2xl overflow-hidden shadow-elevated">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1df765e78-1768153538881.png" 
+                             alt="Portrait of Alexander Chen, WanderLux founder, standing in front of world map in modern office" 
+                             class="w-full h-full object-cover"
+                             loading="lazy"
+                             onerror="this.src='https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=800'; this.onerror=null;">
+                    </div>
+                </div>
+
+                <!-- Content -->
+                <div>
+                    <span class="badge badge-primary text-sm uppercase tracking-wider mb-4 inline-block">Founder's Story</span>
+                    <h2 class="text-4xl md:text-5xl font-headline font-semibold mb-6">A Journey That Changed Everything</h2>
+                    <p class="text-lg text-text-secondary mb-6 leading-relaxed">
+                        In 2017, I found myself at a crossroads. After years in corporate consulting, I took a sabbatical to backpack through Southeast Asia. What started as an escape became a revelation—I discovered that the most profound moments weren't in luxury resorts, but in authentic connections with local communities and conscious exploration of cultures.
+                    </p>
+                    <p class="text-lg text-text-secondary mb-6 leading-relaxed">
+                        I met travelers who shared my values: people seeking transformation, not just vacation. They wanted experiences that aligned with their ethics, supported local economies, and left positive impacts. Yet, no travel company catered to this conscious, sophisticated traveler.
+                    </p>
+                    <p class="text-lg text-text-secondary mb-8 leading-relaxed">
+                        WanderLux was born from this gap—a platform where wanderlust meets purpose, where luxury means depth of experience rather than superficial comfort, and where every journey contributes to a better world.
+                    </p>
+                    <div class="flex items-center space-x-4">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="section-padding bg-white">
+        <div class="container-custom">
+            <div class="text-center mb-16">
+                <span class="badge badge-primary text-sm uppercase tracking-wider mb-4 inline-block">Our Team</span>
+                <h2 class="text-4xl md:text-5xl font-headline font-semibold mb-4">Travel Experts & Local Partners</h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">A diverse team of passionate travelers, cultural experts, and sustainability advocates dedicated to crafting extraordinary journeys</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Team Member 1 -->
+                <div class="card overflow-hidden group cursor-pointer">
+                    <div class="relative aspect-portrait overflow-hidden">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_16c2cfc34-1763295605817.png" 
+                             alt="Portrait of Sarah Martinez, Head of Destination Curation at WanderLux" 
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                             loading="lazy"
+                             onerror="this.src='https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=800'; this.onerror=null;">
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-headline font-semibold mb-1">Sarah Martinez</h3>
+                        <p class="text-sm text-primary mb-3">Head of Destination Curation</p>
+                        <p class="text-sm text-text-secondary mb-4">15+ years exploring 60+ countries, specializing in cultural immersion and sustainable tourism</p>
+                        <div class="flex space-x-3">
+                            <a href="javascript:void(0)" class="text-primary hover:text-primary-700 transition-colors">
+                                <img src="https://images.unsplash.com/photo-1712217559097-cc2aaf698767" alt="LinkedIn profile link" class="w-5 h-5">
+                            </a>
+                            <a href="javascript:void(0)" class="text-primary hover:text-primary-700 transition-colors">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_18aac7085-1768475097428.png" alt="Email contact link" class="w-5 h-5">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="card overflow-hidden group cursor-pointer">
+                    <div class="relative aspect-portrait overflow-hidden">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_160641e89-1763295152619.png" 
+                             alt="Portrait of James O'Connor, Director of Sustainability at WanderLux" 
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                             loading="lazy"
+                             onerror="this.src='https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=800'; this.onerror=null;">
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-headline font-semibold mb-1">James O'Connor</h3>
+                        <p class="text-sm text-primary mb-3">Director of Sustainability</p>
+                        <p class="text-sm text-text-secondary mb-4">Environmental scientist turned travel advocate, pioneering eco-conscious tourism practices</p>
+                        <div class="flex space-x-3">
+                            <a href="javascript:void(0)" class="text-primary hover:text-primary-700 transition-colors">
+                                <img src="https://images.unsplash.com/photo-1712217559097-cc2aaf698767" alt="LinkedIn profile link" class="w-5 h-5">
+                            </a>
+                            <a href="javascript:void(0)" class="text-primary hover:text-primary-700 transition-colors">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_18aac7085-1768475097428.png" alt="Email contact link" class="w-5 h-5">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="card overflow-hidden group cursor-pointer">
+                    <div class="relative aspect-portrait overflow-hidden">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_13e346e14-1763294932872.png" 
+                             alt="Portrait of Priya Sharma, Chief Experience Designer at WanderLux" 
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                             loading="lazy"
+                             onerror="this.src='https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&w=800'; this.onerror=null;">
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-headline font-semibold mb-1">Priya Sharma</h3>
+                        <p class="text-sm text-primary mb-3">Chief Experience Designer</p>
+                        <p class="text-sm text-text-secondary mb-4">Luxury hospitality expert crafting seamless, personalized journeys for discerning travelers</p>
+                        <div class="flex space-x-3">
+                            <a href="javascript:void(0)" class="text-primary hover:text-primary-700 transition-colors">
+                                <img src="https://images.unsplash.com/photo-1712217559097-cc2aaf698767" alt="LinkedIn profile link" class="w-5 h-5">
+                            </a>
+                            <a href="javascript:void(0)" class="text-primary hover:text-primary-700 transition-colors">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_18aac7085-1768475097428.png" alt="Email contact link" class="w-5 h-5">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Member 4 -->
+                <div class="card overflow-hidden group cursor-pointer">
+                    <div class="relative aspect-portrait overflow-hidden">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_11278d7f8-1763296504295.png" 
+                             alt="Portrait of Marcus Thompson, Head of Local Partnerships at WanderLux" 
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                             loading="lazy"
+                             onerror="this.src='https://images.pexels.com/photos/1516680/pexels-photo-1516680.jpeg?auto=compress&cs=tinysrgb&w=800'; this.onerror=null;">
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-headline font-semibold mb-1">Marcus Thompson</h3>
+                        <p class="text-sm text-primary mb-3">Head of Local Partnerships</p>
+                        <p class="text-sm text-text-secondary mb-4">Building authentic connections with local communities and cultural ambassadors worldwide</p>
+                        <div class="flex space-x-3">
+                            <a href="javascript:void(0)" class="text-primary hover:text-primary-700 transition-colors">
+                                <img src="https://images.unsplash.com/photo-1712217559097-cc2aaf698767" alt="LinkedIn profile link" class="w-5 h-5">
+                            </a>
+                            <a href="javascript:void(0)" class="text-primary hover:text-primary-700 transition-colors">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_18aac7085-1768475097428.png" alt="Email contact link" class="w-5 h-5">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CTA Section -->
+    <section id="cta" class="section-padding bg-surface">
+        <div class="container-custom">
+            <div class="cta-section p-12 md:p-16 rounded-2xl text-center">
+                <div class="max-w-3xl mx-auto">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ad7309df-1766826258782.png" alt="Join our journey compass icon" class="w-16 h-16 mx-auto mb-6">
+                    <h2 class="text-3xl md:text-4xl font-headline font-semibold mb-4">Ready to Transform Your Travel?</h2>
+                    <p class="text-lg mb-8 opacity-90">Join thousands of conscious travelers who've discovered that the journey is just as important as the destination</p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="destinations_hub.html" class="btn bg-white text-primary hover:bg-neutral-100 text-lg px-8 py-4">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_154193629-1767967299624.png" alt="Explore destinations icon" class="w-6 h-6 mr-2">
+                            Explore Destinations
+                        </a>
+                        <a href="contact_support.html" class="btn btn-outline text-lg px-8 py-4 bg-white/10 backdrop-blur-sm border-white text-white hover:bg-white hover:text-primary">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1bf69a0a6-1767987399456.png" alt="Contact us icon" class="w-6 h-6 mr-2">
+                            Contact Our Team
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-900 text-white py-12">
+        <div class="container-custom">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <svg class="w-8 h-8" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" fill="white" opacity="0.1"/>
+                            <path d="M20 8C13.373 8 8 13.373 8 20C8 26.627 13.373 32 20 32C26.627 32 32 26.627 32 20C32 13.373 26.627 8 20 8ZM20 10C25.514 10 30 14.486 30 20C30 25.514 25.514 30 20 30C14.486 30 10 25.514 10 20C10 14.486 14.486 10 20 10Z" fill="white"/>
+                            <circle cx="20" cy="20" r="3" fill="#F18F01"/>
+                        </svg>
+                        <span class="font-headline text-xl font-semibold">WanderLux</span>
+                    </div>
+                    <p class="text-sm opacity-80 mb-4">Transform your perspective, not just your location. Curated experiences for conscious travelers.</p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="hover:opacity-80 transition-opacity">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1b9a5f070-1766967796860.png" alt="Facebook social media link" class="w-6 h-6">
+                        </a>
+                        <a href="javascript:void(0)" class="hover:opacity-80 transition-opacity">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1fb3aae0f-1768907274948.png" alt="Instagram social media link" class="w-6 h-6">
+                        </a>
+                        <a href="javascript:void(0)" class="hover:opacity-80 transition-opacity">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1cdcf5959-1767195262423.png" alt="Twitter social media link" class="w-6 h-6">
+                        </a>
+                        <a href="javascript:void(0)" class="hover:opacity-80 transition-opacity">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_18f15d8ce-1768205014549.png" alt="YouTube social media link" class="w-6 h-6">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-headline font-semibold text-lg mb-4">Explore</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="destinations_hub.html" class="hover:text-accent-300 transition-colors">Destinations</a></li>
+                        <li><a href="trip_details.html" class="hover:text-accent-300 transition-colors">Experiences</a></li>
+                        <li><a href="traveler_stories.html" class="hover:text-accent-300 transition-colors">Traveler Stories</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent-300 transition-colors">Travel Guides</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company -->
+                <div>
+                    <h4 class="font-headline font-semibold text-lg mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="about_wander_lux.html" class="hover:text-accent-300 transition-colors">About Us</a></li>
+                        <li><a href="contact_support.html" class="hover:text-accent-300 transition-colors">Contact</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent-300 transition-colors">Careers</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent-300 transition-colors">Press</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h4 class="font-headline font-semibold text-lg mb-4">Support</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="contact_support.html" class="hover:text-accent-300 transition-colors">Help Center</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent-300 transition-colors">Safety</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent-300 transition-colors">Privacy Policy</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent-300 transition-colors">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/20 pt-8 text-center text-sm opacity-80">
+                <p>&copy; 2023 WanderLux. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Sticky Navigation
+        const nav = document.getElementById('main-nav');
+        let lastScroll = 0;
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 100) {
+                nav.classList.add('shadow-elevated');
+            } else {
+                nav.classList.remove('shadow-elevated');
+            }
+
+            lastScroll = currentScroll;
+        });
+
+        // Smooth Scroll for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Intersection Observer for Fade-in Animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards and sections
+        document.querySelectorAll('.card').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Counter Animation for Statistics
+        const animateCounter = (element, target, duration = 2000) => {
+            const start = 0;
+            const increment = target / (duration / 16);
+            let current = start;
+
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    element.textContent = target.toLocaleString();
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(current).toLocaleString();
+                }
+            }, 16);
+        };
+
+        // Trigger counter animations when sustainability section is visible
+        const sustainabilitySection = document.getElementById('sustainability');
+        const sustainabilityObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counters = entry.target.querySelectorAll('.text-2xl');
+                    counters.forEach(counter => {
+                        const target = parseInt(counter.textContent.replace(/[^0-9]/g, ''));
+                        if (!isNaN(target)) {
+                            animateCounter(counter, target);
+                        }
+                    });
+                    sustainabilityObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.3 });
+
+        if (sustainabilitySection) {
+            sustainabilityObserver.observe(sustainabilitySection);
+        }
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en" class="smooth-scroll">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WanderLux - Transform your perspective, not just your location. Curated travel experiences for conscious travelers seeking extraordinary journeys.">
+    <title>WanderLux - Your Journey to Extraordinary Begins Here</title>
+    <link rel="stylesheet" href="../css/main.css">
+  
+  <script type="module" async src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fwanderlux3791back.builtwithrocket.new&_be=https%3A%2F%2Fappanalytics.rocket.new&_v=0.1.14"></script>
+  <script type="module" defer src="https://static.rocket.new/rocket-shot.js?v=0.0.2"></script>
+  </head>
+<body class="bg-background">
+    <!-- Navigation -->
+    <nav id="main-nav" class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm shadow-subtle transition-all duration-300">
+        <div class="container-custom">
+            <div class="flex items-center justify-between py-4">
+                <!-- Logo -->
+                <a href="homepage.html" class="flex items-center space-x-2">
+                    
+                    <span class="font-headline text-2xl font-semibold text-primary">WanderLux</span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="destinations_hub.html" class="nav-link">Destinations</a>
+                    <a href="trip_details.html" class="nav-link">Experiences</a>
+                    <a href="traveler_stories.html" class="nav-link">Stories</a>
+                    <a href="about_wander_lux.html" class="nav-link">About</a>
+                    <a href="contact_support.html" class="nav-link">Contact</a>
+                    <button class="btn btn-primary">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1f4236f83-1767027641753.png" alt="Explore icon" class="w-5 h-5 mr-2">
+                        Start Exploring
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg hover:bg-primary-50 transition-colors">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1b5957374-1766482728093.png" alt="Menu icon" class="w-6 h-6">
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-neutral-200">
+            <div class="container-custom py-4 space-y-4">
+                <a href="destinations_hub.html" class="block nav-link py-2">Destinations</a>
+                <a href="trip_details.html" class="block nav-link py-2">Experiences</a>
+                <a href="traveler_stories.html" class="block nav-link py-2">Stories</a>
+                <a href="about_wander_lux.html" class="block nav-link py-2">About</a>
+                <a href="contact_support.html" class="block nav-link py-2">Contact</a>
+                <button class="btn btn-primary w-full">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1f4236f83-1767027641753.png" alt="Explore icon" class="w-5 h-5 mr-2">
+                    Start Exploring
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Video Background -->
+    <section id="hero" class="relative h-screen flex items-center justify-center overflow-hidden mt-16">
+        <!-- Video Background -->
+        <div class="absolute inset-0 w-full h-full">
+            <img src="https://images.unsplash.com/photo-1571075124529-e4ee547c0507" 
+                 alt="Stunning mountain landscape with traveler overlooking scenic vista at sunset" 
+                 class="w-full h-full object-cover"
+                 onerror="this.src='https://images.pexels.com/photos/1285625/pexels-photo-1285625.jpeg?auto=compress&cs=tinysrgb&w=1920'; this.onerror=null;">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 container-custom text-center text-white animate-fade-in">
+            <h1 class="text-5xl md:text-7xl font-headline font-semibold mb-6 text-balance">
+                Your Journey to<br>
+                <span class="text-accent-300">Extraordinary</span> Begins Here
+            </h1>
+            <p class="text-xl md:text-2xl font-body mb-8 max-w-3xl mx-auto text-balance opacity-90">
+                Transform your perspective, not just your location. Discover curated experiences for conscious travelers.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="destinations_hub.html" class="btn btn-primary text-lg px-8 py-4">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_154193629-1767967299624.png" alt="Explore destinations icon" class="w-6 h-6 mr-2">
+                    Explore Destinations
+                </a>
+                <a href="trip_details.html" class="btn btn-outline text-lg px-8 py-4 bg-white/10 backdrop-blur-sm border-white text-white hover:bg-white hover:text-primary">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1881854af-1769071008001.png" alt="Plan journey icon" class="w-6 h-6 mr-2">
+                    Plan Your Journey
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Real-time Booking Notification -->
+        <div id="booking-notification" class="absolute bottom-8 left-8 bg-white rounded-xl shadow-elevated p-4 max-w-sm animate-slide-up hidden lg:block">
+            <div class="flex items-center space-x-3">
+                <img src="https://images.unsplash.com/photo-1663576139884-f9d3220035b7" 
+                     alt="Recent traveler profile photo" 
+                     class="w-12 h-12 rounded-full object-cover"
+                     onerror="this.src='https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=200'; this.onerror=null;">
+                <div class="flex-1">
+                    <p class="text-sm font-medium text-text-primary">Sarah M. just booked</p>
+                    <p class="text-xs text-text-secondary">Bali Wellness Retreat</p>
+                </div>
+                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_128050c6e-1769071008469.png" alt="Booking confirmed icon" class="w-6 h-6">
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Destinations Carousel -->
+    <section id="featured-destinations" class="section-padding bg-surface">
+        <div class="container-custom">
+            <div class="text-center mb-12">
+                <span class="badge badge-primary text-sm uppercase tracking-wider mb-4 inline-block">Featured Destinations</span>
+                <h2 class="text-4xl md:text-5xl font-headline font-semibold mb-4">Discover Your Next Adventure</h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">Handpicked destinations that promise transformative experiences and unforgettable memories</p>
+            </div>
+
+            <!-- Destinations Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Destination Card 1 -->
+                <div class="card group overflow-hidden cursor-pointer transform transition-all duration-300 hover:-translate-y-2">
+                    <div class="relative aspect-portrait overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1666328756649-6edd42628536" 
+                             alt="Serene Bali temple surrounded by lush tropical greenery and traditional architecture" 
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                             loading="lazy"
+                             onerror="this.src='https://images.pexels.com/photos/2166559/pexels-photo-2166559.jpeg?auto=compress&cs=tinysrgb&w=800'; this.onerror=null;">
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary-900/80 via-primary-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                            <p class="text-white text-sm mb-2">From $2,499 • 7 Days</p>
+                            <a href="trip_details.html" class="btn btn-primary btn-sm">
+                                View Details
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10bd2a355-1766753864338.png" alt="Arrow right icon" class="w-4 h-4 ml-2">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="badge badge-success">Popular</span>
+                            <div class="flex items-center space-x-1">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1d91ad5ac-1768829017507.png" alt="Rating star icon" class="w-5 h-5">
+                                <span class="text-sm font-medium">4.9</span>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-headline font-semibold mb-2 destination-name">Bali, Indonesia</h3>
+                        <p class="text-text-secondary mb-4">Immerse yourself in spiritual wellness, ancient temples, and pristine beaches</p>
+                        <div class="flex items-center space-x-4 text-sm text-text-secondary">
+                            <div class="flex items-center space-x-1">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1fedb0d1e-1767092317907.png" alt="Group size icon" class="w-4 h-4">
+                                <span>Max 12</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1602b475e-1768475106649.png" alt="Sustainability icon" class="w-4 h-4">
+                                <span>Eco-Friendly</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination Card 2 -->
+                <div class="card group overflow-hidden cursor-pointer transform transition-all duration-300 hover:-translate-y-2">
+                    <div class="relative aspect-portrait overflow-hidden">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ccf9b5c7-1767789087775.png" 
+                             alt="Majestic Patagonian mountains with dramatic peaks and glacial landscapes" 
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                             loading="lazy"
+                             onerror="this.src='https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg?auto=compress&cs=tinysrgb&w=800'; this.onerror=null;">
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary-900/80 via-primary-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                            <p class="text-white text-sm mb-2">From $3,899 • 10 Days</p>
+                            <a href="trip_details.html" class="btn btn-primary btn-sm">
+                                View Details
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10bd2a355-1766753864338.png" alt="Arrow right icon" class="w-4 h-4 ml-2">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="badge badge-warning">Adventure</span>
+                            <div class="flex items-center space-x-1">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1d91ad5ac-1768829017507.png" alt="Rating star icon" class="w-5 h-5">
+                                <span class="text-sm font-medium">4.8</span>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-headline font-semibold mb-2 destination-name">Patagonia, Chile</h3>
+                        <p class="text-text-secondary mb-4">Trek through dramatic landscapes where glaciers meet mountains in raw beauty</p>
+                        <div class="flex items-center space-x-4 text-sm text-text-secondary">
+                            <div class="flex items-center space-x-1">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1fedb0d1e-1767092317907.png" alt="Group size icon" class="w-4 h-4">
+                                <span>Max 8</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1136b365a-1766867163782.png" alt="Activity level icon" class="w-4 h-4">
+                                <span>Active</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination Card 3 -->
+                <div class="card group overflow-hidden cursor-pointer transform transition-all duration-300 hover:-translate-y-2">
+                    <div class="relative aspect-portrait overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1560197858-956527661f58" 
+                             alt="Ancient Kyoto temple with traditional Japanese architecture and cherry blossoms" 
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                             loading="lazy"
+                             onerror="this.src='https://images.pexels.com/photos/402028/pexels-photo-402028.jpeg?auto=compress&cs=tinysrgb&w=800'; this.onerror=null;">
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary-900/80 via-primary-900/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                            <p class="text-white text-sm mb-2">From $3,299 • 9 Days</p>
+                            <a href="trip_details.html" class="btn btn-primary btn-sm">
+                                View Details
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10bd2a355-1766753864338.png" alt="Arrow right icon" class="w-4 h-4 ml-2">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="badge badge-primary">Cultural</span>
+                            <div class="flex items-center space-x-1">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1d91ad5ac-1768829017507.png" alt="Rating star icon" class="w-5 h-5">
+                                <span class="text-sm font-medium">5.0</span>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-headline font-semibold mb-2 destination-name">Kyoto, Japan</h3>
+                        <p class="text-text-secondary mb-4">Experience timeless traditions, zen gardens, and the art of mindful living</p>
+                        <div class="flex items-center space-x-4 text-sm text-text-secondary">
+                            <div class="flex items-center space-x-1">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1fedb0d1e-1767092317907.png" alt="Group size icon" class="w-4 h-4">
+                                <span>Max 10</span>
+                            </div>
+                            <div class="flex items-center space-x-1">
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1a4330101-1768310740944.png" alt="Culinary experience icon" class="w-4 h-4">
+                                <span>Culinary</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="destinations_hub.html" class="btn btn-outline text-lg">
+                    View All Destinations
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10bd2a355-1766753864338.png" alt="Arrow right icon" class="w-5 h-5 ml-2">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose WanderLux -->
+    <section id="why-choose" class="section-padding bg-white">
+        <div class="container-custom">
+            <div class="text-center mb-16">
+                <span class="badge badge-primary text-sm uppercase tracking-wider mb-4 inline-block">Why WanderLux</span>
+                <h2 class="text-4xl md:text-5xl font-headline font-semibold mb-4">Where Wanderlust Meets Luxury</h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">We don't just sell trips—we curate life-changing experiences that align with your values and aspirations</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Feature 1 -->
+                <div class="text-center group">
+                    <div class="w-20 h-20 bg-primary-50 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-primary-100 transition-colors duration-300">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_11e0c00df-1765893751844.png" alt="Curated experiences icon" class="w-10 h-10">
+                    </div>
+                    <h3 class="text-xl font-headline font-semibold mb-3">Curated Experiences</h3>
+                    <p class="text-text-secondary">Handpicked journeys designed by travel experts who know the hidden gems</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="text-center group">
+                    <div class="w-20 h-20 bg-success-50 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-success-100 transition-colors duration-300">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_124fad923-1765293575722.png" alt="Sustainable travel icon" class="w-10 h-10">
+                    </div>
+                    <h3 class="text-xl font-headline font-semibold mb-3">Sustainable Travel</h3>
+                    <p class="text-text-secondary">Eco-conscious adventures that respect local communities and environments</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="text-center group">
+                    <div class="w-20 h-20 bg-secondary-50 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-secondary-100 transition-colors duration-300">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_164c86f34-1764910274672.png" alt="Personalized service icon" class="w-10 h-10">
+                    </div>
+                    <h3 class="text-xl font-headline font-semibold mb-3">Personalized Service</h3>
+                    <p class="text-text-secondary">24/7 concierge support and customized itineraries tailored to your dreams</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="text-center group">
+                    <div class="w-20 h-20 bg-accent-50 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-accent-100 transition-colors duration-300">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ac3f61b5-1764803510792.png" alt="Trust and safety icon" class="w-10 h-10">
+                    </div>
+                    <h3 class="text-xl font-headline font-semibold mb-3">Trust & Safety</h3>
+                    <p class="text-text-secondary">Fully insured trips with comprehensive safety protocols and support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Traveler Stories Slider -->
+    <section id="traveler-stories" class="section-padding bg-gradient-to-br from-primary-50 to-secondary-50">
+        <div class="container-custom">
+            <div class="text-center mb-12">
+                <span class="badge badge-primary text-sm uppercase tracking-wider mb-4 inline-block">Traveler Stories</span>
+                <h2 class="text-4xl md:text-5xl font-headline font-semibold mb-4">Transformative Journeys</h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">Real stories from travelers who discovered more than destinations</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1bc5c8783-1763301532375.png" 
+                             alt="Portrait of Emily Chen, satisfied WanderLux traveler" 
+                             class="w-16 h-16 rounded-full object-cover"
+                             loading="lazy"
+                             onerror="this.src='https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=200'; this.onerror=null;">
+                        <div>
+                            <h4 class="font-headline font-semibold text-lg">Emily Chen</h4>
+                            <p class="text-sm text-text-secondary">Bali Wellness Retreat</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-1 mb-4">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                    </div>
+                    <p class="text-text-secondary italic mb-4">"This wasn't just a vacation—it was a complete transformation. The mindfulness practices and local connections changed how I see the world."</p>
+                    <a href="traveler_stories.html" class="text-primary hover:text-primary-700 font-medium text-sm flex items-center">
+                        Read Full Story
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10bd2a355-1766753864338.png" alt="Arrow right icon" class="w-4 h-4 ml-1">
+                    </a>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1a09e743b-1763299363083.png" 
+                             alt="Portrait of Marcus Rodriguez, satisfied WanderLux traveler" 
+                             class="w-16 h-16 rounded-full object-cover"
+                             loading="lazy"
+                             onerror="this.src='https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=200'; this.onerror=null;">
+                        <div>
+                            <h4 class="font-headline font-semibold text-lg">Marcus Rodriguez</h4>
+                            <p class="text-sm text-text-secondary">Patagonia Adventure</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-1 mb-4">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                    </div>
+                    <p class="text-text-secondary italic mb-4">"The attention to detail and local expertise made this the adventure of a lifetime. Every moment was perfectly orchestrated yet felt spontaneous."</p>
+                    <a href="traveler_stories.html" class="text-primary hover:text-primary-700 font-medium text-sm flex items-center">
+                        Read Full Story
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10bd2a355-1766753864338.png" alt="Arrow right icon" class="w-4 h-4 ml-1">
+                    </a>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1882bdd54-1763294200845.png" 
+                             alt="Portrait of Sarah Thompson, satisfied WanderLux traveler" 
+                             class="w-16 h-16 rounded-full object-cover"
+                             loading="lazy"
+                             onerror="this.src='https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=200'; this.onerror=null;">
+                        <div>
+                            <h4 class="font-headline font-semibold text-lg">Sarah Thompson</h4>
+                            <p class="text-sm text-text-secondary">Kyoto Cultural Journey</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-1 mb-4">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1ae445608-1764905966114.png" alt="5 star rating" class="w-5 h-5">
+                    </div>
+                    <p class="text-text-secondary italic mb-4">"WanderLux connected me with authentic experiences I never would have found on my own. The local guides became friends for life."</p>
+                    <a href="traveler_stories.html" class="text-primary hover:text-primary-700 font-medium text-sm flex items-center">
+                        Read Full Story
+                        <img src="https://img.rocket.new/generatedImages/rocket_gen_img_10bd2a355-1766753864338.png" alt="Arrow right icon" class="w-4 h-4 ml-1">
+                    </a>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="traveler_stories.html" class="btn btn-primary text-lg">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1b2ae6039-1767402794338.png" alt="Read stories icon" class="w-5 h-5 mr-2">
+                    Read More Stories
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter CTA -->
+    <section id="newsletter" class="section-padding bg-white">
+        <div class="container-custom">
+            <div class="cta-section p-12 md:p-16 rounded-2xl text-center">
+                <div class="max-w-3xl mx-auto">
+                    <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1c028b8d0-1767009651912.png" alt="Newsletter icon" class="w-16 h-16 mx-auto mb-6">
+                    <h2 class="text-3xl md:text-4xl font-headline font-semibold mb-4">Get Inspired Weekly</h2>
+                    <p class="text-lg mb-8 opacity-90">Join 50,000+ conscious travelers receiving exclusive destination guides, travel tips, and special offers</p>
+                    
+                    <form class="max-w-md mx-auto">
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <input type="email" 
+                                   placeholder="Enter your email" 
+                                   class="form-input flex-1 bg-white/10 border-white/30 text-white placeholder-white/60 focus:ring-white"
+                                   required>
+                            <button type="submit" class="btn bg-white text-primary hover:bg-neutral-100">
+                                Subscribe
+                                <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1a7e3d724-1768530299897.png" alt="Send icon" class="w-5 h-5 ml-2">
+                            </button>
+                        </div>
+                        <p class="text-sm mt-4 opacity-75">No spam, unsubscribe anytime. We respect your privacy.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Footer -->
+    <footer class="bg-primary-900 text-white py-12">
+        <div class="container-custom">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <svg class="w-8 h-8" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" fill="white" opacity="0.1"/>
+                            <path d="M20 8C13.373 8 8 13.373 8 20C8 26.627 13.373 32 20 32C26.627 32 32 26.627 32 20C32 13.373 26.627 8 20 8ZM20 10C25.514 10 30 14.486 30 20C30 25.514 25.514 30 20 30C14.486 30 10 25.514 10 20C10 14.486 14.486 10 20 10Z" fill="white"/>
+                            <circle cx="20" cy="20" r="3" fill="#F18F01"/>
+                        </svg>
+                        <span class="font-headline text-xl font-semibold">WanderLux</span>
+                    </div>
+                    <p class="text-sm opacity-80 mb-4">Transform your perspective, not just your location. Curated experiences for conscious travelers.</p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="hover:opacity-80 transition-opacity">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1b9a5f070-1766967796860.png" alt="Facebook social media icon" class="w-6 h-6">
+                        </a>
+                        <a href="javascript:void(0)" class="hover:opacity-80 transition-opacity">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_1f9c7aecf-1764660938700.png" alt="Instagram social media icon" class="w-6 h-6">
+                        </a>
+                        <a href="javascript:void(0)" class="hover:opacity-80 transition-opacity">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_11caec31f-1764660939199.png" alt="Twitter social media icon" class="w-6 h-6">
+                        </a>
+                        <a href="javascript:void(0)" class="hover:opacity-80 transition-opacity">
+                            <img src="https://img.rocket.new/generatedImages/rocket_gen_img_159fb7bdd-1768352517985.png" alt="YouTube social media icon" class="w-6 h-6">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-headline font-semibold text-lg mb-4">Explore</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="destinations_hub.html" class="hover:text-accent-300 transition-colors">Destinations</a></li>
+                        <li><a href="trip_details.html" class="hover:text-accent-300 transition-colors">Experiences</a></li>
+                        <li><a href="traveler_stories.html" class="hover:text-accent-300 transition-colors">Traveler Stories</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent-300 transition-colors">Travel Guides</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company -->
+                <div>
+                    <h4 class="font-headline font-semibold text-lg mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="about_wander_lux.html" class="hover:text-accent-300 transition-colors">About Us</a></li>
+                        <li><a href="contact_support.html" class="hover:text-accent-300 transition-colors">Contact</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent-300 transition-colors">Careers</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent-300 transition-colors">Press</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h4 class="font-headline font-semibold text-lg mb-4">Support</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="contact_support.html" class="hover:text-accent-300 transition-colors">Help Center</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent-300 transition-colors">Safety</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent-300 transition-colors">Privacy Policy</a></li>
+                        <li><a href="javascript:void(0)" class="hover:text-accent-300 transition-colors">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/20 pt-8 text-center text-sm opacity-80">
+                <p>&copy; 2026 WanderLux. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Sticky Navigation
+        const nav = document.getElementById('main-nav');
+        let lastScroll = 0;
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 100) {
+                nav.classList.add('shadow-elevated');
+            } else {
+                nav.classList.remove('shadow-elevated');
+            }
+
+            lastScroll = currentScroll;
+        });
+
+        // Booking Notification Animation
+        const bookingNotification = document.getElementById('booking-notification');
+        
+        function showBookingNotification() {
+            bookingNotification.classList.remove('hidden');
+            setTimeout(() => {
+                bookingNotification.classList.add('hidden');
+            }, 5000);
+        }
+
+        // Show notification after 3 seconds
+        setTimeout(showBookingNotification, 3000);
+
+        // Repeat notification every 30 seconds
+        setInterval(showBookingNotification, 30000);
+
+        // Smooth Scroll for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form Submission Handler
+        const newsletterForm = document.querySelector('#newsletter form');
+        newsletterForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = newsletterForm.querySelector('input[type="email"]').value;
+            alert(`Thank you for subscribing! We'll send travel inspiration to ${email}`);
+            newsletterForm.reset();
+        });
+
+        // Intersection Observer for Fade-in Animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards and sections
+        document.querySelectorAll('.card, .testimonial-card').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
